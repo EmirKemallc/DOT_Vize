@@ -88,9 +88,6 @@ PrefabInstance:
       addedObject: {fileID: 7304044741326973912}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0104039ac122caf4dba5f314d06e7fef, type: 3}
       insertIndex: -1
-      addedObject: {fileID: -4518802521484570597}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0104039ac122caf4dba5f314d06e7fef, type: 3}
-      insertIndex: -1
       addedObject: {fileID: -8331504630032253366}
   m_SourcePrefab: {fileID: 100100000, guid: 0104039ac122caf4dba5f314d06e7fef, type: 3}
 --- !u!1 &5212125591609093581 stripped
@@ -148,19 +145,6 @@ CapsuleCollider:
   m_Height: 0.32141766
   m_Direction: 1
   m_Center: {x: 0, y: 0.16071172, z: 0}
---- !u!114 &-4518802521484570597
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5212125591609093581}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b54d967ee537264eb3dafd3aa958518, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DestroyFruits
-  scoreManager: {fileID: 0}
 --- !u!114 &-8331504630032253366
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -174,3 +158,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FruitCatch
   scoreManager: {fileID: 0}
+  audioManager: {fileID: 0}

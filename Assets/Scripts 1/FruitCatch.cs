@@ -1,13 +1,15 @@
 using System;
 using UnityEngine;
 
+
 public class FruitCatch : MonoBehaviour
 {
    [SerializeField] private ScoreManager scoreManager;
    [SerializeField] private AudioManager audioManager;
+   
    private void Start()
    {
-       scoreManager = GameObject.Find("ScoreManager").GetComponent<ScoreManager>();
+       scoreManager = GameObject.Find("Canvas").GetComponent<ScoreManager>();
        audioManager = GameObject.Find("AudioManager").GetComponent<AudioManager>();
        
    }
@@ -45,6 +47,20 @@ public class FruitCatch : MonoBehaviour
                Destroy(this.gameObject);
                audioManager.Play("Boom");
                break;
+       }
+   }
+   private void OnCollisionEnter(Collision other)
+   {
+       if (other.gameObject.tag == "Floor" && this.tag == "Bomb")
+       {
+           Destroy(this.gameObject);
+           audioManager.Play("Lost");
+       }
+       else if (other.gameObject.tag == "Floor")
+       {
+           scoreManager.SubtractScore(1);
+           Destroy(this.gameObject);
+           audioManager.Play("Lost");
        }
    }
 }

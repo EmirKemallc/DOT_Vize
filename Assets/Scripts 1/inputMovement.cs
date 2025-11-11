@@ -9,14 +9,13 @@ public class BallManager : MonoBehaviour
 
     private void FixedUpdate()
     {
-        hareket();
+        Hareket();
     }
 
-    private void hareket()
+    private void Hareket()
     {
         float horizontal =  Input.GetAxis("Horizontal");
-        float vertical =  Input.GetAxis("Vertical");
-        Vector3 direction = new Vector3(horizontal, 0f, vertical);
-        transform.Translate(direction * moveSpeed * Time.deltaTime , Space.World);
+        Vector3 direction = new Vector3(horizontal, 0f, 0F);
+        transform.Translate(direction * (moveSpeed * Time.deltaTime) , Space.World);
     }
 }
